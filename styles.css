@@ -1,0 +1,33 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+/*#img1,#img2,#img3,#img4,#img5{
+    width: 10rem;
+    height: 20rem;
+}*/
+body{
+    min-height: 100vh;
+    background-color: #FFB78A;
+}
+.carousel-img {
+    height: 50vh;
+    object-fit: cover;
+}
+.mi-navbar{
+    margin: 15px;    
+    padding-top: 15px;
+    background-color: burlywood;
+    border-radius: 12px;
+    margin-left: 15rem;
+    margin-right: 15rem;
+    text-align: center;
+}
+.row{
+    color: beige;
+}
+.row a{
+  text-decoration: none;
+  color: inherit;
+}
